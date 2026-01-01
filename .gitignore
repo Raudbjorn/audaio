@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+/build
+/.svelte-kit
+/package
+
+# Rust
+src-tauri/target/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# Keep bundled models (but not large ones)
+# To bundle voices, add them to src-tauri/resources/models/
+# and remove this line or use git lfs
+src-tauri/resources/models/*.onnx
